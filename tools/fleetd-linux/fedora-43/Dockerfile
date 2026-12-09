@@ -4,8 +4,8 @@ COPY fleet-osquery_amd64.rpm /
 COPY run-fleetd.sh /
 RUN chmod +x /run-fleetd.sh
 
-RUN dnf install --assumeyes ca-certificates
+RUN dnf install --assumeyes ca-certificates && dnf clean all
 
-RUN dnf install --assumeyes /fleet-osquery_amd64.rpm
+RUN dnf install --assumeyes /fleet-osquery_amd64.rpm && dnf clean all
 
 ENTRYPOINT ["/run-fleetd.sh"]

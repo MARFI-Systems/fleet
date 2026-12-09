@@ -63,6 +63,8 @@
     "@okta/oidc-middleware": {
       "uuid": "11.1.1"
     },
-    "body-parser": "1.20.6"
+    "body-parser": "1.20.9",
+    "compression": "1.8.2",
+    "proxy-addr": "2.0.8"
   }
 }
