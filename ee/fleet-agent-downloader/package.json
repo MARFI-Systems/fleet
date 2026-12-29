@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "eslint": "5.16.0",
-    "htmlhint": "0.11.0",
+    "htmlhint": "1.9.2",
     "lesshint": "6.3.6",
     "grunt": "1.5.3",
     "sails-hook-grunt": "^5.0.0"
